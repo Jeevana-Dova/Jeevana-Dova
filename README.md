@@ -1,8 +1,8 @@
 # Hi there, I'm Jeevana Dova 👋
 
-### Data Scientist | Machine Learning Engineer | Generative AI · RAG · Recommendation Systems · MLOps
+### Machine Learning Engineer | AI Engineer | Data Scientist | Generative AI · RAG · Recommendation Systems · MLOps
 
-I enjoy turning data into useful applications and exploring how machine learning systems move from experimentation to deployment.
+I enjoy building intelligent, scalable AI systems, with a focus on information retrieval, generative AI, and machine learning applications that solve real-world problems.
 
 ---
 
@@ -71,8 +71,6 @@ Investigated how streamflow, baseflow conditions, and air temperature relate to 
 - Developed and compared Logistic Regression, Random Forest, and XGBoost classification models.
 - Combined statistical analysis and machine learning to support understanding of environmental risk.
 
-<!-- Add a link to your thesis PDF or research repository here when available. -->
-
 ---
 
 ### 📜 Certifications
@@ -85,6 +83,8 @@ Investigated how streamflow, baseflow conditions, and air temperature relate to 
 
 ### 🎯 Current Interests
 
+- Semantic search, hybrid retrieval, and ranking optimization
+- Retrieval-Augmented Generation (RAG) and multimodal AI systems
 - Recommendation and personalization systems
 - Scalable ML infrastructure and efficient inference
 - Reliable generative AI and agentic applications
