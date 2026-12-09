@@ -1,6 +1,6 @@
 # Hi there, I'm Jeevana Dova 👋
 
-### Machine Learning Engineer | AI Engineer | Data Scientist | Generative AI · RAG · Recommendation Systems · MLOps
+### Machine Learning Engineer | AI Engineer | Generative AI · RAG · Recommendation Systems · MLOps
 
 I enjoy building intelligent, scalable AI systems, with a focus on information retrieval, generative AI, and machine learning applications that solve real-world problems.
 
@@ -75,6 +75,7 @@ Investigated how streamflow, baseflow conditions, and air temperature relate to 
 
 ### 📜 Certifications
 
+- AI Vector Search Certified Professional – Oracle Cloud Infrastructure
 - AWS Certified Machine Learning – Specialty
 - AWS Certified Data Analytics – Specialty
 - AWS Certified Solutions Architect – Associate
